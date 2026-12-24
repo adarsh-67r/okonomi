@@ -1,0 +1,11 @@
+asdcontrol
+cups
+cups-filters
+cups-pk-helper
+fantasi
+flowtunes
+google-chrome
+libreoffice-fresh
+pi-coding-agent
+superwhisper-bin
+system-config-printer

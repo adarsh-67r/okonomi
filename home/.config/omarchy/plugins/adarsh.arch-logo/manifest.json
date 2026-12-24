@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "adarsh.arch-logo",
+  "name": "Arch logo",
+  "version": "1.0.0",
+  "author": "adarsh",
+  "description": "Opens the Omarchy menu from an Arch logo",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "displayName": "Arch logo", "description": "Opens the Omarchy menu from an Arch logo", "category": "Compositor", "allowMultiple": false, "defaultSection": "left" }
+}

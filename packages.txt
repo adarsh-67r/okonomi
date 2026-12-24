@@ -1,0 +1,15 @@
+antigravity-cli
+brave-origin-bin
+cloudflare-warp-bin
+discord
+freedownloadmanager
+onlyoffice-bin
+opencode
+pnpm
+spotify
+ttf-ms-fonts
+visual-studio-code-bin
+vlc
+vlc-plugin-ass
+vlc-plugin-ffmpeg
+vlc-plugin-freetype
