@@ -11,6 +11,20 @@ Omarchy, the way I like it.
 
 [Omarchy](https://omarchy.org) is named after the first. This is the second: my own picks on top of it, kept here so I can get my desktop back on any machine.
 
+<table>
+<tr>
+<td colspan="2"><a href="assets/screenshots/terminals.webp"><img src="assets/screenshots/terminals.webp" alt="fastfetch, Neovim and lazygit in glassy terminals"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="assets/screenshots/desktop.webp"><img src="assets/screenshots/desktop.webp" alt="The Solitude wallpaper with the bar and dock"></a></td>
+<td width="50%"><a href="assets/screenshots/cliamp.webp"><img src="assets/screenshots/cliamp.webp" alt="fastfetch next to the cliamp music player"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="assets/screenshots/neovim.webp"><img src="assets/screenshots/neovim.webp" alt="Neovim with the file tree open"></a></td>
+<td width="50%"><a href="assets/screenshots/lazyvim.webp"><img src="assets/screenshots/lazyvim.webp" alt="The LazyVim start screen"></a></td>
+</tr>
+</table>
+
 ## 献立 · The order
 
 <p align="center">
@@ -38,7 +52,7 @@ okonomi
 ├── packages.txt    what gets added
 ├── remove.txt      what can go
 ├── test.sh         checks the restore
-├── assets/         logo, wordmark and receipt
+├── assets/         artwork and screenshots
 └── home/           my files, laid out like ~
 ```
 
