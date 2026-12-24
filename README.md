@@ -17,7 +17,7 @@ Omarchy, the way I like it.
 <img src="assets/receipt.svg" width="480" alt="A receipt. My order: Brave Origin instead of Chrome, Neovim instead of Plain, the Solitude theme, Papercraft icons, an Arch logo, glassy windows and bar, a shorter date and time, 14 px text, and fastfetch when a terminal opens. On the side: VS Code, OpenCode, Antigravity CLI, pnpm, Spotify, VLC, Discord, OnlyOffice, Microsoft fonts, Free Download Manager and Cloudflare WARP. Hold the LibreOffice, printing and Chrome.">
 </p>
 
-The full lists are in [packages.txt](packages.txt) and [remove.txt](remove.txt). Keybindings and the rest of Hyprland stay stock, so Omarchy's updates keep applying.
+The full lists are in [packages.txt](packages.txt) and [remove.txt](remove.txt). Browsers, documents and video are only lightly see-through, set in [hyprland.lua](home/.config/hypr/hyprland.lua). Keybindings and the rest of Hyprland stay stock.
 
 ## 注文 · Install
 

@@ -10,6 +10,7 @@ cd "$(dirname "$0")"
 FILES=(
   .bashrc
   .config/fastfetch/config.jsonc
+  .config/hypr/hyprland.lua
   .config/omarchy/branding
   .config/omarchy/plugins/adarsh.arch-logo
   .config/omarchy/shell.json
